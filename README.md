@@ -1,5 +1,6 @@
 # Tata 1mg Operational & Business Analytics (SQL Project)
 
+
 ## Executive Summary
 This project provides an end-to-end SQL analysis of Tata 1mg's operational, sales, and customer lifecycle data (`tata1mg_db`). Using MySQL, this repository evaluates monthly performance KPIs, regional demand, express delivery bottlenecks, seasonal category growth, lab collection efficiency, customer retention risks, and payment cancellations.
 
