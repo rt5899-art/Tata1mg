@@ -16,7 +16,7 @@ The analysis connects across core relational tables within `tata1mg_db`:
 
 ## Business Questions & Key Findings
 
-| # | Business Focus | Key Analytical Finding |
+| Questions | Business Focus | Key Analytical Finding |
 | :--- | :--- | :--- |
 | **Q1** | **October 2026 KPI Snapshot** | Tracked total orders, successfully delivered volume, net revenue, and Average Order Value (AOV) for October 2026. |
 | **Q2** | **Top 10 Cities by Order Volume** | Ranked top-performing cities and calculated their percentage share of total company orders. |
